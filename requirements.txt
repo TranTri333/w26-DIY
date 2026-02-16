@@ -1,0 +1,8 @@
+# For GitHub API
+requests>=2.31.0
+
+# (Optional) For easier GitHub API handling if we switch later
+PyGithub>=2.1.1
+
+# For safer environment variable handling
+python-dotenv>=1.0.0
